@@ -1,0 +1,28 @@
+{
+  "name": "@aspirarise/sdk-js",
+  "version": "1.0.0",
+  "description": "Core JavaScript SDK for Aspirarise A/B Testing Platform",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "dev": "tsup src/index.ts --format cjs,esm --watch --dts",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": [
+    "feature-flags",
+    "ab-testing",
+    "experimentation",
+    "aspirarise"
+  ],
+  "author": "Aspirarise Team",
+  "license": "MIT",
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  }
+}
